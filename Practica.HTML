@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Servicio INFOTEP</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    margin: 20px;
+}  
+
+.contenedor {
+       width: 100%;
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+.encabezado {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+}
+
+.fecha {
+    font-size: 14px;
+}
+
+.fecha input {
+   width: 45px;
+}
+
+h2 {
+   font-size: 19px;
+   margin-bottom: 10px;
+}
+
+.seccion {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding: 6px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.fila {
+   display: flex;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 7px;
+   margin: 8px 0;
+   font-size: 13px;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 5px;
+    min-width: 200px;
+}
+
+input[type="text" ]`
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+    border: 1px solid black;
+    height: 23px;
+    min-width: 30px;
+}
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-right: 10px;
+}
+.completo {
+    flex: 1;
+}
+.educacion {
+    font-size: 13px;
+    line-height: 2;
+}
+.informacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    font-size: 12px;
+    margin-top: 12px;
+}
+.informacion h4 {
+    margin-bottom: 5px;
+}
+.firma {
+    width: 230px;
+    text-align: center;
+    border-top: 1px solid black;
+    padding-top: 5px;
+    margin-top: 35px;
+}
+.autorizado {
+    text-align: center;
+    border-top: 1px solid black;
+    padding: 7px;
+    font-weight: bold;
+}
+.pie {
+    font-size: 13px;
+    line-height: 2.5;
+    margin-top: 10px;
+}
+@media(max-width: 650px) {
+    body {
+        margin: 5px;
+    }
+    .contenedor {
+        padding: 8px;
+    }
+    .informacion {
+        grid-template-columns: 1fr;
+    }
+    .fila {
+        gap: 5px;
+    }
+}
+@media print {
+    body {
+        margin: 0;
+    }
+    .contenedor {
+        max-width: 100%;
+    }
+}
+</style>
+</head>
+<body>
+<div class="contenedor">
+    <div class="encabezado">
+        <div class="fecha">
+            Fecha:
+            <input type="text">
+            <input type="text">
+            <input type="text">
+        </div>
+    </div>
+    <h2>SOLICITUD DE SERVICIO DE FORMACIÓN PROFESIONAL</h2>
+    <div class="seccion">DATOS DEL SERVICIO</div>
+    <div class="fila">
+        1- SERVICIO/CURSO SOLICITADO
+        <input type="text" class="completo">
+    </div>
+    <div class="fila">
+        2- HORARIO DISPONIBLE
+        <label class="opcion"><input type="checkbox"> MAÑANA</label>
+        <label class="opcion"><input type="checkbox"> TARDE</label>
+        <label class="opcion"><input type="checkbox"> NOCHE</label>
+        <label class="opcion"><input type="checkbox"> SÁBADO</label>
+        <label class="opcion"><input type="checkbox"> DOMINGO</label>
+    </div>
+    <div class="seccion">DATOS PERSONALES</div>
+    <div class="fila">
+        <div class="campo">3- APELLIDOS <input type="text"></div>
+        <div class="campo">4- NOMBRES <input type="text"></div>
+    </div>
+    <div class="fila">
+        <div class="campo">5- APODO <input type="text"></div>
+        <div class="campo">6- CÉDULA O PASAPORTE <input type="text"></div>
+    </div>
+    <div class="fila">
+        7- SEXO
+        <label class="opcion">M <input type="checkbox"></label>
+        <label class="opcion">F <input type="checkbox"></label>
+    </div>
+    <div class="fila">
+        8- ESTADO CIVIL:
+        <label class="opcion">SOLTERO/A <input type="checkbox"></label>
+        <label class="opcion">CASADO/A <input type="checkbox"></label>
+        <label class="opcion">DIVORCIADO/A <input type="checkbox"></label>
+        <label class="opcion">UNIÓN LIBRE <input type="checkbox"></label>
+    </div>
+    <div class="fila">
+        9- DIRECCIÓN
+        <input type="text" class="completo">
+    </div>
+    <div class="fila">
+        <div class="campo">10- PROVINCIA <input type="text"></div>
+        <div class="campo">11- CIUDAD <input type="text"></div>
+    </div>
+    <div class="fila">
+        <div class="campo">12- MUNICIPIO <input type="text"></div>
+        <div class="campo">13- SECTOR/BARRIO <input type="text"></div>
+    </div>
+    <div class="fila">
+        14- TELÉFONOS:
+        RESIDENCIAL <input type="text">
+        MÓVIL <input type="text">
+        OTRO <input type="text">
+    </div>
+    <div class="fila">
+        15- FECHA DE NACIMIENTO
+        <input type="text">
+        16- EDAD
+        <input type="text">
+    </div>
+    <div class="fila">
+        17- LUGAR DE NACIMIENTO
+        <input type="text" class="completo">
+    </div>
+    <div class="fila">
+        18- CORREO ELECTRÓNICO
+        <input type="email" class="completo">
+    </div>
+    <div class="fila">
+        19- ¿ES USTED UNA PERSONA CON DISCAPACIDAD?
+        <label class="opcion">SÍ <input type="checkbox"></label>
+        <label class="opcion">NO <input type="checkbox"></label>
+    </div>
+    <div class="fila">
+        EN CASO AFIRMATIVO, ESPECIFIQUE CUÁL:
+        <label class="opcion">AUDITIVA <input type="checkbox"></label>
+        <label class="opcion">MOTRIZ <input type="checkbox"></label>
+        <label class="opcion">VISUAL <input type="checkbox"></label>
+        <label class="opcion">INTELECTUAL <input type="checkbox"></label>
+    </div>
+    <div class="seccion">DATOS EDUCACIONALES</div>
+    <div class="fila">
+        20- ESTUDIA EN LA ACTUALIDAD:
+        SÍ <input type="checkbox">
+        EN QUÉ HORARIO: <input type="text">
+        NO <input type="checkbox">
+    </div>
+    <div class="educacion">
+        <b>21- NIVEL DE EDUCACIÓN:</b>
+        (MARCAR EL ÚLTIMO CURSO APROBADO EN LA EDUCACIÓN FORMAL)
+        <div>SABE LEER Y ESCRIBIR <input type="checkbox"></div>
+        <div>
+            EDUCACIÓN BÁSICA <input type="checkbox">
+            GRADO <input type="text">
+        </div>
+        <div>
+            EDUCACIÓN MEDIA <input type="checkbox">
+            GRADO <input type="text">
+        </div>
+        <div>
+            UNIVERSITARIO INCOMPLETO
+            <input type="checkbox">
+            NIVEL <input type="text">
+            CARRERA <input type="text">
+        </div>
+        <div>
+            UNIVERSITARIO COMPLETO
+            <input type="checkbox">
+            PROFESIÓN <input type="text">
+        </div>
+    </div>
+    <div class="seccion">DATOS LABORALES</div>
+    <div class="fila">
+        22- SITUACIÓN LABORAL:
+        <label class="opcion">EMPLEADO <input type="checkbox"></label>
+        <label class="opcion">DESEMPLEADO <input type="checkbox"></label>
+        <label class="opcion">BUSCANDO PRIMER EMPLEO <input type="checkbox"></label>
+    </div>
+    <div class="fila">
+        <label class="opcion">TRABAJADOR POR CUENTA PROPIA <input type="checkbox"></label>
+        <label class="opcion">JORNALERO (CHIRIPERO) <input type="checkbox"></label>
+        <label class="opcion">TRABAJADOR EMPRESA FAMILIAR <input type="checkbox"></label>
+    </div>
+    <b><u>RELLENAR SOLO SI ES EMPLEADO</u></b>
+    <div class="fila">
+        23- NOMBRE DE LA EMPRESA:
+        <input type="text">
+        24- TELÉFONO:
+        <input type="text">
+    </div>
+    <div class="fila">
+        25- OCUPACIÓN O PUESTO QUE USTED DESEMPEÑA ACTUALMENTE:
+        <input type="text" class="completo">
+    </div>
+    <div class="fila">
+        26- HORARIO DE TRABAJO:
+        <input type="text" class="completo">
+    </div>
+    <div class="fila">
+        27- ACTIVIDAD PRINCIPAL DE LA EMPRESA:
+        <input type="text" class="completo">
+    </div>
+    <div class="seccion">INFORMACIONES IMPORTANTES</div>
+    <div class="informacion">
+        <div>
+            <h4>TODOS LOS SOLICITANTES</h4>
+            Deben anexar fotocopias de:
+            <p>- Cédula de identidad y electoral o pasaporte.</p>
+            <p>- Documentación que avale nivel de escolaridad.</p>
+            <small>
+            (Siempre que el programa de formación exija escolaridad
+            de 8vo. en adelante).
+            </small>
+        </div>
+        <div>
+            <h4>SOLICITANTES REMITIDOS POR EMPRESAS</h4>
+            Deben anexar constancia de trabajo de la empresa donde labora.
+            <h4>SOLICITANTES DEL SERVICIO DE EVALUACIÓN/CERTIFICACIÓN</h4>
+            Deben presentar constancias de experiencia de trabajo
+            en la ocupación a evaluar.
+        </div>
+    </div>
+    <div class="firma">
+        Firma solicitante
+    </div>
+    <div class="autorizado">
+        Para ser rellenado por personal autorizado solamente
+    </div>
+    <div class="pie">
+        Recibido por: ______________________________
+        Fecha: __________________________
+        <br>
+        Persona responsable: ______________________________________
+        <br>
+        Gerencia Regional: ________________________________________
+        <br>
+        Centro, empresa o institución: _____________________________
+    </div>
+</div>
+</body>
+</html>
